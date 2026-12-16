@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+requests
+python-dotenv
+websockets
+# Optional: AIRIA specific library if it existed
+# airia-sdk
